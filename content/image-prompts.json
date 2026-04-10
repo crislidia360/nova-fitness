@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "use_case": "Profile Picture",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a sleek ponytail, natural beauty with minimal makeup, wearing a minimal black sports bra, confident smile looking directly at camera, shoulders and face portrait crop, clean white background, studio lighting, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 2,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing naturally, natural beauty with glowing skin, wearing minimal white crop top and grey leggings, doing a warrior yoga pose on a rooftop at golden hour, city skyline in background, warm sunset light, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 3,
+    "use_case": "Product Cover",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a high ponytail, natural beauty, wearing minimal black workout set, standing in a powerful pose with arms crossed, modern bright gym background slightly blurred, text space at top and bottom for product title, dramatic studio lighting with rim light, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, product cover layout",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 4,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in ponytail, natural beauty, wearing minimal neon green sports bra and black shorts, mid-jump squat with dynamic energy, bright modern room, motion blur on hair, energetic expression, text space at top, consistent character, same face, professional photography, bright lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 5,
+    "use_case": "Blog Header",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in loose waves, natural beauty with dewy skin, wearing minimal sage green tank top, sitting at a clean modern desk writing in a notebook with a laptop open, healthy smoothie beside her, bright natural window light, lifestyle editorial feel, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, wide composition with text space on left",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 6,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a messy bun, natural beauty, wearing minimal dusty rose workout set, holding a dumbbell in a bicep curl, clean modern home gym with plants, soft natural lighting from large windows, focused determined expression, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 7,
+    "use_case": "Product Cover",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing, natural beauty, wearing minimal white apron over grey tee, standing in a bright modern kitchen surrounded by colorful healthy ingredients on marble counter, holding a wooden cutting board with fresh vegetables, warm inviting kitchen lighting, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, product cover composition with space for title text",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 8,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in high ponytail, natural beauty with light sweat glow, wearing minimal charcoal grey sports bra and matching shorts, demonstrating a plank position on a yoga mat, modern living room, engaged core visible, strong form, text space at top of frame, consistent character, same face, professional photography, bright clean lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 9,
+    "use_case": "Blog Header",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair down and natural, natural beauty, wearing minimal black leggings and cream sweater, walking on an urban street at sunrise with a gym bag, coffee in hand, city morning atmosphere, golden hour side lighting, candid lifestyle moment, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, wide panoramic composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 10,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a low bun, natural beauty with minimal makeup, wearing minimal olive green workout set, doing a deep lunge stretch in a sunlit park with green trees, morning dew on grass, peaceful serene expression, outdoor fitness setting, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, natural golden morning light",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 11,
+    "use_case": "Product Cover",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in ponytail, natural beauty, wearing minimal all-black workout outfit, in a powerful standing pose in a minimalist bright white studio, legs apart hands on hips superhero pose, dramatic directional lighting creating shadow, text space at top for title, consistent character, same face, professional photography, clean white background, fitness aesthetic, high quality, 4K, book cover composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 12,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing with movement, natural beauty, wearing minimal burgundy sports bra and black leggings, doing a high kick or dynamic jump, bright studio with clean background, dynamic action freeze frame, hair in motion, energetic joyful expression, consistent character, same face, professional photography, bright studio lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 13,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in side braid, natural beauty, wearing minimal light blue matching workout set, preparing a colorful smoothie bowl in a bright modern kitchen, top-down angle of the bowl with fresh fruits and granola arranged beautifully, warm inviting kitchen light, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 14,
+    "use_case": "Blog Header",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing behind her, natural beauty, wearing minimal black running outfit, running on a scenic trail with mountains and greenery, motion captured mid-stride, determined focused expression, epic landscape backdrop, golden hour lighting, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, wide cinematic composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 15,
+    "use_case": "Profile Picture",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair down with natural waves, natural beauty with warm glowing skin, wearing minimal white fitted tank top, close-up headshot from chest up, warm genuine smile, clean soft grey studio background, beauty ring light creating catch lights in eyes, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, portrait composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 16,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a high ponytail, natural beauty, wearing minimal coral sports bra and black high-waisted leggings, doing a hip thrust on a bench in a clean modern gym, demonstrating perfect form, focused expression, side angle showing glute engagement, consistent character, same face, professional photography, bright gym lighting, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 17,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in messy bun, natural beauty with post-workout glow, wearing minimal dark navy workout set, holding a shaker bottle and flexing one arm, playful confident expression, mirror selfie style in a bright gym, text space at top, consistent character, same face, professional photography, bright gym mirror lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 18,
+    "use_case": "Blog Header",
+    "prompt": "Flat lay composition of fitness items: yoga mat, resistance bands, water bottle, healthy snack, workout journal, earbuds, and a phone showing the NOVA Fitness logo, all arranged on a clean white marble surface, minimalist aesthetic, overhead shot, soft even lighting, fitness brand photography style, professional photography, clean background, fitness aesthetic, high quality, 4K, wide horizontal composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 19,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a ponytail, natural beauty, wearing minimal matching purple workout set, doing a standing overhead press with light dumbbells in a bright home gym, showing proper form, engaged core, determined expression, consistent character, same face, professional photography, clean bright background, fitness aesthetic, high quality, 4K, slightly below angle showing power",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 20,
+    "use_case": "Product Cover",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing with a gentle breeze, natural beauty, wearing minimal matching emerald green workout set, standing on a beach at sunrise with waves in background, powerful silhouette pose with hands on hips, warm golden sunrise colors, text space at top for product branding, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K, inspiring composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 21,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in ponytail, natural beauty, wearing minimal black crop top, close-up showing her measuring food portions in a bright kitchen, holding a food scale with chicken breast, educational teaching expression, text overlay space at top, kitchen background with healthy ingredients, consistent character, same face, professional photography, bright kitchen lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 22,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair natural and flowing, natural beauty with warm tones, wearing minimal cream loungewear set, sitting cross-legged on a cozy couch with a book and tea, warm living room with candles and plants, relaxed self-care moment, genuine peaceful smile, consistent character, same face, professional photography, warm soft natural lighting, lifestyle aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 23,
+    "use_case": "Blog Header",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in low ponytail, natural beauty, wearing minimal grey workout top, standing at a kitchen counter with meal prep containers in a row, portioning grilled chicken and vegetables, organized meal prep station, bright modern kitchen, overhead angle showing colorful food, consistent character, same face, professional photography, bright even lighting, fitness aesthetic, high quality, 4K, wide horizontal composition with text space",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 24,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a high ponytail with wisps framing face, natural beauty with slight sweat glow, wearing minimal teal sports bra and dark shorts, doing mountain climbers on a yoga mat in a bright living room, dynamic action shot with one knee driven forward, intense focused expression, consistent character, same face, professional photography, clean bright lighting, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 25,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair down, natural beauty, wearing minimal casual jeans and white tee, standing in a grocery store holding two products comparing nutrition labels, thoughtful analytical expression, grocery store aisle background, educational content vibe, text space at top, consistent character, same face, professional photography, bright fluorescent store lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 26,
+    "use_case": "Profile Picture",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair pulled back neatly, natural beauty with bronzed glowing skin, wearing minimal black racerback tank top, three-quarter portrait shot with arms lightly crossed, strong confident expression with slight smile, clean gradient grey to white studio background, professional beauty lighting with soft shadows, consistent character, same face, professional photography, clean background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "1:1"
+  },
+  {
+    "id": 27,
+    "use_case": "Instagram Post",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in a french braid, natural beauty, wearing minimal pastel pink workout set, doing a deep squat with perfect form in an outdoor urban setting with graffiti walls, street fitness aesthetic, confident powerful expression, golden hour side lighting creating long shadows, consistent character, same face, professional photography, clean urban background, fitness aesthetic, high quality, 4K",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  },
+  {
+    "id": 28,
+    "use_case": "Blog Header",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in ponytail, natural beauty, wearing minimal dark workout set, in a bright modern gym doing a deadlift with proper form, barbell in hands, back straight, knees bent, focused expression, gym equipment softly blurred in background, consistent character, same face, professional photography, clean bright gym lighting, fitness aesthetic, high quality, 4K, wide horizontal composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "16:9"
+  },
+  {
+    "id": 29,
+    "use_case": "TikTok Thumbnail",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair in messy ponytail, natural beauty with authentic post-workout look, wearing minimal grey hoodie over sports bra, making a protein shake in a blender with fruits flying in slow motion, fun playful expression, bright kitchen, energetic dynamic composition, text space at top, consistent character, same face, professional photography, bright fun lighting, fitness aesthetic, high quality, 4K, vertical composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "9:16"
+  },
+  {
+    "id": 30,
+    "use_case": "Product Cover",
+    "prompt": "Athletic woman, approximately 28 years old, long dark hair flowing majestically, natural beauty with radiant skin, wearing minimal all-white minimal sportswear, standing on a mountain peak at golden hour with clouds below, arms raised in triumph, epic dramatic landscape, cinematic golden light with lens flare, text space at top and bottom for branding, consistent character, same face, professional photography, clean epic background, fitness aesthetic, high quality, 4K, inspirational product cover composition",
+    "negative_prompt": "cartoon, anime, deformed, blurry, low quality, oversexualized",
+    "aspect_ratio": "4:5"
+  }
+]
